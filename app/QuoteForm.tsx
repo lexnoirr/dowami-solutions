@@ -56,7 +56,7 @@ Sent through Dowami Solutions website.
       <h3 className="text-2xl font-bold">Request a website quote</h3>
 
       <p className="mt-3 text-sm leading-6 text-slate-400">
-        Tell us about your project. We'll receive your enquiry through WhatsApp
+        Tell us about your project. We&apos;ll receive your enquiry through WhatsApp
         and get back to you.
       </p>
 

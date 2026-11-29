@@ -1,0 +1,26 @@
+DOWAMI SOLUTIONS WEBSITE UPDATE
+
+Files in this archive are updated project files. Copy/merge the contents into your existing
+dowami-solutions project folder, allowing these files to replace the existing versions.
+
+Updated:
+- app/page.tsx: refreshed sales messaging and calls to action; updated portfolio from Savanna Simba
+  Trails to Toureka Trails; added St Georges Academy; added live website links for both projects;
+  added a three-step project process.
+- app/layout.tsx: replaced default Create Next App metadata with Dowami Solutions page metadata
+  and social sharing descriptions; changed the root layout children type to ReactNode.
+- app/QuoteForm.tsx: only fixed an existing JSX lint issue; the WhatsApp quote form and number
+  remain unchanged.
+
+Portfolio live links:
+- Toureka Trails: https://savanna-simba-trails.vercel.app/
+- St Georges Academy: https://st-georges-academy.vercel.app/
+
+Checks:
+- These two links were added exactly as supplied.
+- TypeScript check and ESLint passed in the previous update.
+- Next production build could not be completed in the previous Linux environment because the
+  required platform-specific Next.js compiler could not be downloaded (network unavailable).
+  Run `npm run build` on your Windows machine after applying the update.
+
+No deployment or GitHub push has been performed.

@@ -47,21 +47,21 @@ const projects = [
   },
   {
     number: "02",
-    name: "Savanna Simba Trails",
+    name: "Toureka Trails",
     category: "Tourism & Travel",
     description:
-      "A travel website showcasing Kenyan safari experiences, tour packages and bookings.",
-    url: "",
-    status: "Website Preview Coming Soon",
+      "A tour and travel platform designed to present Kenyan safari packages and support customer bookings.",
+    url: "https://savanna-simba-trails.vercel.app/",
+    status: "Live Website",
   },
   {
     number: "03",
-    name: "Corporate Website Concept",
-    category: "Business Website",
+    name: "St Georges Academy",
+    category: "Education",
     description:
-      "A demonstration of our approach to clean, modern and professional business websites.",
-    url: "",
-    status: "Design Concept",
+      "A school website concept with a clear admissions journey and a demonstration application-management dashboard.",
+    url: "https://st-georges-academy.vercel.app/",
+    status: "Live Website",
   },
 ];
 
@@ -208,9 +208,9 @@ export default function Home() {
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
-              We design professional websites and digital experiences that
-              help Kenyan businesses connect with customers, build credibility
-              and grow.
+              We build professional, mobile-friendly websites that help
+              Kenyan businesses explain what they offer, earn customer trust
+              and turn online visits into enquiries.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
@@ -221,11 +221,17 @@ export default function Home() {
                 Start Your Project →
               </a>
 
+              <WhatsAppLink
+                message="Hello Dowami Solutions, I would like to discuss a website for my business."
+                className="rounded-lg border border-white/20 px-7 py-4 font-semibold transition hover:border-orange-500 hover:bg-white/5"
+              >
+                Chat on WhatsApp ↗
+              </WhatsAppLink>
               <a
                 href="#portfolio"
                 className="rounded-lg border border-white/20 px-7 py-4 font-semibold transition hover:border-orange-500 hover:bg-white/5"
               >
-                Explore Our Work
+                View Our Work
               </a>
             </div>
 
@@ -370,8 +376,52 @@ export default function Home() {
               on your goals.
             </p>
             <a href="#contact" className="mt-8 inline-flex font-bold text-orange-500 hover:text-orange-400">
-              Let's discuss your business →
+              Let&apos;s discuss your business →
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* HOW WE WORK */}
+      <section className="border-y border-white/5 bg-[#101C2D] py-20">
+        <div className="mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="max-w-2xl">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-500">
+              A simple process
+            </p>
+            <h2 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
+              From your idea to a website that is ready for customers.
+            </h2>
+            <p className="mt-4 leading-7 text-slate-400">
+              Clear steps, direct communication and a website shaped around
+              what your business actually needs.
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            {[
+              {
+                number: "01",
+                title: "Tell us about your business",
+                description: "Share your goals, the pages you need and the features that will help your customers.",
+              },
+              {
+                number: "02",
+                title: "Review your website",
+                description: "We shape the design and functionality around your brief, then share it with you for feedback.",
+              },
+              {
+                number: "03",
+                title: "Prepare to go live",
+                description: "After approval, we help prepare your website for launch and explain the next steps.",
+              },
+            ].map((step) => (
+              <article key={step.number} className="rounded-2xl border border-white/10 bg-[#0B1220] p-7">
+                <p className="text-sm font-bold text-orange-500">{step.number}</p>
+                <h3 className="mt-5 text-xl font-bold">{step.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-400">{step.description}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
@@ -389,8 +439,8 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-md leading-7 text-slate-400">
-              Explore projects and concepts demonstrating our approach to
-              website design and digital experiences.
+              Explore selected live projects across e-commerce, travel and
+              education. Open each website to see our work in action.
             </p>
           </div>
 
@@ -455,7 +505,7 @@ export default function Home() {
               Straightforward website pricing.
             </h2>
             <p className="mt-5 leading-7 text-slate-400">
-              Choose a starting package. We'll discuss your requirements and
+              Choose a starting package. We&apos;ll discuss your requirements and
               provide a clear quotation.
             </p>
           </div>
@@ -517,14 +567,15 @@ export default function Home() {
 
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-orange-500">
-              Let's work together
+              Let&apos;s work together
             </p>
             <h2 className="mt-5 text-4xl font-extrabold leading-tight sm:text-5xl">
-              Ready to take your business online?
+              Let&apos;s plan a website that works for your business.
             </h2>
             <p className="mt-6 max-w-lg leading-8 text-slate-400">
-              Tell us about your business and what you want to achieve. Let's
-              discuss a website that helps you connect with more customers.
+              Tell us what you do, who your customers are and what you want
+              your website to achieve. We&apos;ll discuss a practical way forward
+              and provide a quotation based on your requirements.
             </p>
 
             <div className="mt-9 space-y-5">
